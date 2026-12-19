@@ -3,7 +3,7 @@
 
 package:
   name: r-ggmuller
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ac2409c1d992bede4406974f3fbe6ab01ceac9c8f1f3dd308349ce2a749c1942
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
